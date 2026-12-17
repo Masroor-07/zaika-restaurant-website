@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zaika Deccan — Slow-Cooked Dum &amp; Crispy Delights</title>
+    <meta name="description" content="3D interactive royal dum biryani and crispy fry kitchen: Chicken Dum Biryani, Mutton Dum Biryani, Bucket Biryani, Prawn & Fish Biryani, Chicken 65, Chicken Lollypop Dry, Drumstick Chicken, Prawn 65 Dry, Fish Finger, Crispy Prawn Fry, and Chicken Masala.">
+    <link rel="stylesheet" href="./assets/css/fonts.css">
+    <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+
+<body>
+    <div class="dh-progress" aria-hidden="true">
+        <div class="dh-progress__bar"></div>
+    </div>
+    <canvas class="dh-ember-canvas" aria-hidden="true"></canvas>
+
+    <!-- Sticky Glassmorphic Header -->
+    <header class="dh-hdr">
+        <div class="dh-wrap dh-hdr__in">
+            <a class="dh-brand" href="#hero">
+			<span class="dh-brand__crest" aria-hidden="true">Z</span>
+			<span class="dh-brand__text">
+				<strong>Zaika Deccan</strong>
+				<span>Slow-Cooked Dum &amp; Crispy Delights</span>
+			</span>
+		</a>
+            <nav class="dh-nav" aria-label="Primary">
+                <a href="#dish-theatre">3D Showcase</a>
+                <a href="#ghee-film">Saffron Film</a>
+                <a href="#spice-craft">11 Spices</a>
+                <a href="#bucket-builder">Bucket Builder</a>
+                <a href="#full-menu">All 13 Dishes</a>
+                <a href="#dum-journey">Our Craft</a>
+            </nav>
+            <div class="dh-hdr__actions">
+                <div class="dh-curr-switch" role="group" aria-label="Currency">
+                    <button class="dh-curr-btn" type="button" data-curr="INR">&#8377; INR</button>
+                    <button class="dh-curr-btn is-active" type="button" data-curr="USD">$ USD</button>
+                </div>
+                <button class="dh-bag-btn" type="button" data-open-bag data-cursor="Bag">
+				<span>Feast Bag</span>
+				<span class="dh-bag-count">0</span>
+			</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- SECTION 1: GRAND 3D VIDEO HERO WITH CONSUMIX BADGES & FLOATING CUTOUTS -->
+        <section class="dh-hero" id="hero" aria-label="Royal Dum Biryani Hero">
+            <video class="dh-hero__video" autoplay muted loop playsinline preload="auto" poster="./assets/images/hero-dum-poster.webp" aria-hidden="true">
+			<source src="./assets/video/hero-dum-handi-scrub.mp4" type="video/mp4">
+		</video>
+            <div class="dh-hero__rays" aria-hidden="true"></div>
+            <div class="dh-hero__giant-word" aria-hidden="true">BIRIYANI</div>
+
+            <div class="dh-wrap dh-hero__grid">
+                <div>
+                    <span class="dh-eyebrow"><i aria-hidden="true"></i>Dough-Sealed Copper Handis · Served Piping Hot</span>
+                    <h1>Slow-Sealed <em>Royal Dum</em> &amp; Fiery 65.</h1>
+                    <p class="dh-hero__lead">Thirteen signature crowd-pleasers — from saffron-layered Chicken, Mutton, Prawn &amp; Fish Dum Biryanis and party Bucket Biryanis to crackling Chicken 65, Lollypops, Fish Fingers &amp; Crispy Prawn Fry.</p>
+                    <div class="dh-hero__ctas">
+                        <a class="dh-btn dh-btn--gold" href="#full-menu" data-cursor="Order">Explore All 13 Dishes &rarr;</a>
+                        <a class="dh-btn dh-btn--ghost" href="#bucket-builder" data-cursor="Build">Customize a Bucket</a>
+                    </div>
+                    <div class="dh-hero__stats">
+                        <div><strong>90 Min</strong><span>Slow Coal Dum</span></div>
+                        <div><strong>11 Spices</strong><span>Toasted at Dawn</span></div>
+                        <div><strong>13 Dishes</strong><span>Biryani &amp; Crispy Fry</span></div>
+                    </div>
+                </div>
+
+                <div class="dh-hero__stage">
+                    <div class="dh-hero__halo" aria-hidden="true"></div>
+                    <div class="dh-pill-badge"><span aria-hidden="true"></span>100% Aged Basmati &amp; Desi Ghee</div>
+                    <img class="dh-float-spice dh-float-spice--1" src="./assets/images/spice-anise-cut.webp" alt="" aria-hidden="true" decoding="async">
+                    <img class="dh-float-spice dh-float-spice--2" src="./assets/images/spice-chilli-cut.webp" alt="" aria-hidden="true" decoding="async">
+                    <img class="dh-float-spice dh-float-spice--3" src="./assets/images/spice-mint-cut.webp" alt="" aria-hidden="true" decoding="async">
+                    <img class="dh-hero__dish" src="./assets/images/dish-chicken-dum-cut.webp" alt="Royal Chicken Dum Biryani in a hammered copper handi" data-cursor="Spin" decoding="async">
+                    <div class="dh-stamp" aria-hidden="true">
+                        <div class="dh-stamp__inner">&#9733; AUTHENTIC DUM HANDI &#9733; ZAIKA DECCAN</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: PINNED 6-DISH 3D TRANSPARENT ROTATING THEATRE (01/06 -> 06/06) -->
+        <section class="dh-theatre" id="dish-theatre" aria-label="3D Signature Dish Showcase">
+            <div class="dh-theatre__watermark" aria-hidden="true">CHICKEN DUM</div>
+            <div class="dh-wrap">
+                <div class="dh-theatre__top">
+                    <span>01 — 3D Interactive Dish Stage</span>
+                    <span>Scroll or drag plate to spin 360&deg;</span>
+                </div>
+                <div class="dh-theatre__grid">
+                    <div>
+                        <div class="dh-counter" aria-live="polite">
+                            <span class="dh-counter__cur">01</span>
+                            <span class="dh-counter__tot">/ 06</span>
+                        </div>
+                        <div class="dh-theatre__cat">ROYAL HANDI · 90 MIN DUM</div>
+                        <h2 class="dh-theatre__title">Chicken Dum Biryani</h2>
+                        <p class="dh-theatre__desc">Bone-in farm chicken marinated overnight in curd &amp; 11 roasted spices, layered with aged saffron basmati and slow-sealed under dough.</p>
+                        <div class="dh-theatre__buy">
+                            <span class="dh-price dh-theatre__price" data-usd="14.5" data-inr="349">$14.50</span>
+                            <button class="dh-btn dh-btn--gold" type="button" data-theatre-add data-cursor="Add">+ Add to Bag</button>
+                        </div>
+                    </div>
+
+                    <div class="dh-wheel" data-cursor="Spin">
+                        <div class="dh-wheel__orbit" aria-hidden="true"></div>
+                        <div class="dh-wheel__stack">
+                            <figure class="dh-wheel__item is-active"><img src="./assets/images/dish-chicken-dum-cut.webp" alt="Chicken Dum Biryani" decoding="async"></figure>
+                            <figure class="dh-wheel__item"><img src="./assets/images/dish-mutton-dum-cut.webp" alt="Mutton Dum Biryani" loading="lazy" decoding="async"></figure>
+                            <figure class="dh-wheel__item"><img src="./assets/images/dish-bucket-biryani-cut.webp" alt="Grand Bucket Biryani" loading="lazy" decoding="async"></figure>
+                            <figure class="dh-wheel__item"><img src="./assets/images/dish-prawn-fish-cut.webp" alt="Coastal Prawn and Fish Biryani" loading="lazy" decoding="async"></figure>
+                            <figure class="dh-wheel__item"><img src="./assets/images/dish-chicken65-cut.webp" alt="Chicken 65 and Chicken Lollypop Dry" loading="lazy" decoding="async"></figure>
+                            <figure class="dh-wheel__item"><img src="./assets/images/dish-masala-fry-cut.webp" alt="Chicken Masala and Crispy Seafood Fry" loading="lazy" decoding="async"></figure>
+                        </div>
+                        <span class="dh-wheel__hint" aria-hidden="true">Drag to rotate &bull; 360&deg;</span>
+                    </div>
+
+                    <div class="dh-spec-box">
+                        <div class="dh-gauge">
+                            <div class="dh-gauge__ring">
+                                <svg class="dh-gauge__svg" viewBox="0 0 76 76" aria-hidden="true">
+								<circle class="dh-gauge__track" cx="38" cy="38" r="32"></circle>
+								<circle class="dh-gauge__arc" cx="38" cy="38" r="32"></circle>
+							</svg>
+                                <span class="dh-gauge__val">90m</span>
+                            </div>
+                            <div class="dh-gauge__meta">
+                                <strong>Slow Dough Dum</strong>
+                                <span>Sealed copper handi over embers</span>
+                            </div>
+                        </div>
+                        <ul class="dh-notes" aria-label="Dish craft highlights">
+                            <li><span class="dh-notes__n">01</span><span>Aged Himalayan long-grain basmati</span></li>
+                            <li><span class="dh-notes__n">02</span><span>Kashmiri saffron milk &amp; desi ghee</span></li>
+                            <li><span class="dh-notes__n">03</span><span>Crisp golden birista onions &amp; mint</span></li>
+                            <li><span class="dh-notes__n">04</span><span>Served with burani raita &amp; mirchi salan</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="dh-theatre__foot">
+                    <div class="dh-dish-tabs" role="group" aria-label="Choose showcase dish">
+                        <button class="dh-dish-tab is-active" type="button">01 · Chicken Dum</button>
+                        <button class="dh-dish-tab" type="button">02 · Mutton Dum</button>
+                        <button class="dh-dish-tab" type="button">03 · Bucket Biryani</button>
+                        <button class="dh-dish-tab" type="button">04 · Prawn &amp; Fish</button>
+                        <button class="dh-dish-tab" type="button">05 · Chicken 65</button>
+                        <button class="dh-dish-tab" type="button">06 · Masala &amp; Fry</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: DUAL OPPOSITE-DIRECTION KINETIC PRODUCT MARQUEE -->
+        <section class="dh-marquee" aria-hidden="true">
+            <div class="dh-marquee__row">
+                <div class="dh-marquee__track">
+                    <span class="dh-marquee__w">Royal Biryani</span><span class="dh-marquee__dot"></span>
+                    <span class="dh-marquee__w dh-marquee__w--stroke">Bucket Biryani</span><span class="dh-marquee__dot"></span>
+                    <span class="dh-marquee__w dh-marquee__w--gold">Chicken Dum Biryani</span><span class="dh-marquee__dot"></span>
+                    <span class="dh-marquee__w">Mutton Dum Biryani</span><span class="dh-marquee__dot"></span>
+                    <span class="dh-marquee__w dh-marquee__w--stroke">Prawn Biryani</span><span class="dh-marquee__dot"></span>
+                    <span class="dh-marquee__w dh-marquee__w--gold">Fish Biryani</span><span class="dh-marquee__dot"></span>
+                </div>
+            </div>
+            <div class="dh-marquee__row">
+                <div class="dh-marquee__track">
+                    <span class="dh-marquee__w dh-marquee__w--gold">Chicken 65</span><span class="dh-marquee__dot"></span>
+                    <span class="dh-marquee__w dh-marquee__w--stroke">Chicken Lollypop Dry</span><span class="dh-marquee__dot"></span>
+                    <span class="dh-marquee__w">Drumstick Chicken</span><span class="dh-marquee__dot"></span>
+                    <span class="dh-marquee__w dh-marquee__w--stroke">Prawn 65 Dry</span><span class="dh-marquee__dot"></span>
+                    <span class="dh-marquee__w dh-marquee__w--gold">Fish Finger</span><span class="dh-marquee__dot"></span>
+                    <span class="dh-marquee__w">Crispy Prawn Fry</span><span class="dh-marquee__dot"></span>
+                    <span class="dh-marquee__w dh-marquee__w--stroke">Chicken Masala</span><span class="dh-marquee__dot"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: FRAME-ACCURATE GOP-3 SCROLL-SCRUBBED GHEE & SPICE FILM -->
+        <section class="dh-film" id="ghee-film" aria-label="Saffron, Ghee and Dum scroll film">
+            <video class="dh-film__video" muted playsinline preload="auto" poster="./assets/images/ghee-pour-poster.webp" aria-hidden="true">
+			<source src="./assets/video/spice-ghee-pour-scrub.mp4" type="video/mp4">
+		</video>
+            <div class="dh-film__veil" aria-hidden="true"></div>
+
+            <a class="dh-film__card dh-film__card--l1" href="#full-menu" data-cursor="View">
+			<img src="./assets/images/dish-chicken-dum-cut.webp" alt="Chicken Dum Biryani" loading="lazy">
+			<span>Chicken Dum</span>
+		</a>
+            <a class="dh-film__card dh-film__card--r1" href="#full-menu" data-cursor="View">
+			<img src="./assets/images/dish-chicken65-cut.webp" alt="Chicken 65" loading="lazy">
+			<span>Chicken 65</span>
+		</a>
+            <a class="dh-film__card dh-film__card--l2" href="#full-menu" data-cursor="View">
+			<img src="./assets/images/dish-prawn-fish-cut.webp" alt="Prawn Biryani" loading="lazy">
+			<span>Prawn Biryani</span>
+		</a>
+            <a class="dh-film__card dh-film__card--r2" href="#full-menu" data-cursor="View">
+			<img src="./assets/images/dish-masala-fry-cut.webp" alt="Chicken Masala" loading="lazy">
+			<span>Chicken Masala</span>
+		</a>
+
+            <div class="dh-film__center">
+                <h2 class="dh-film__title">Saffron.<em>Ghee.</em>Patience.</h2>
+                <p class="dh-film__sub">Scroll gently through pure A2 desi ghee cascading over toasted star anise, green cardamom, and Kashmiri saffron — the exact aromatic seal poured over every handi before dum.</p>
+                <div class="dh-film__scrub-hud">
+                    <span>Scroll-Linked 3D Film</span>
+                    <span class="dh-film__bar"><span class="dh-film__bar-fill"></span></span>
+                    <span data-film-pct>0%</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: ELEVEN SPICES INTERACTIVE LEDGER -->
+        <section class="dh-sec dh-sec--surface" id="spice-craft" aria-label="Eleven roasted spices">
+            <div class="dh-wrap">
+                <div class="dh-sec__head">
+                    <h2>Eleven Spices. <em>Toasted every morning.</em></h2>
+                    <p>Hover or tap any botanical below to inspect the hand-roasted spice foundation inside our Biryanis, Chicken Masala, and fiery 65 marinades.</p>
+                </div>
+                <div class="dh-spices">
+                    <div class="dh-spice-visual" data-cursor="Inspect">
+                        <img class="dh-spice-visual__img" src="./assets/images/spice-anise-cut.webp" alt="Whole toasted star anise, green cardamom and cinnamon bark" loading="lazy">
+                        <div class="dh-spice-visual__caption" aria-live="polite">
+                            <strong data-sp-title>Kashmiri Mongra Saffron &amp; Star Anise</strong>
+                            <span data-sp-desc>Steeped in warm buffalo milk for 40 minutes before threading through layered basmati rice.</span>
+                        </div>
+                    </div>
+                    <ul class="dh-spice-list">
+                        <li class="dh-spice-item is-active" data-rot="0" data-title="Kashmiri Mongra Saffron &amp; Star Anise" data-desc="Steeped in warm milk for 40 minutes before threading through Chicken &amp; Mutton Dum Biryani.">
+                            <span class="dh-spice-item__n">01</span>
+                            <div><strong>Kashmiri Saffron</strong><span>Pampore crimson threads steeped in warm milk</span></div>
+                            <span class="dh-spice-item__tag">Dum Core</span>
+                        </li>
+                        <li class="dh-spice-item" data-rot="24" data-title="Idukki Green Cardamom" data-desc="Cracked fresh at 5 AM so sweet floral essential oils perfume every grain of basmati.">
+                            <span class="dh-spice-item__n">02</span>
+                            <div><strong>Green Cardamom</strong><span>Hand-crushed Idukki pods for sweet aroma</span></div>
+                            <span class="dh-spice-item__tag">Aromatic</span>
+                        </li>
+                        <li class="dh-spice-item" data-rot="-18" data-title="Guntur &amp; Byadgi Red Chillies" data-desc="Stone-ground into a vivid ruby paste giving Chicken 65, Lollypops &amp; Prawn 65 Dry their fiery crunch.">
+                            <span class="dh-spice-item__n">03</span>
+                            <div><strong>Guntur Red Chilli</strong><span>Natural ruby heat for Chicken 65 &amp; Prawn 65 Dry</span></div>
+                            <span class="dh-spice-item__tag">Fiery 65</span>
+                        </li>
+                        <li class="dh-spice-item" data-rot="42" data-title="Tellicherry Black Pepper" data-desc="Coarse-cracked over Crispy Prawn Fry, Drumstick Chicken, and slow-simmered Chicken Masala.">
+                            <span class="dh-spice-item__n">04</span>
+                            <div><strong>Tellicherry Pepper</strong><span>Bold coastal warmth for seafood &amp; masala</span></div>
+                            <span class="dh-spice-item__tag">Coastal</span>
+                        </li>
+                        <li class="dh-spice-item" data-rot="-32" data-title="Ceylon Cinnamon, Clove &amp; Mace" data-desc="Whole bark and flower petals simmered into the yakhni bone stock for 3 hours.">
+                            <span class="dh-spice-item__n">05</span>
+                            <div><strong>Cinnamon &amp; Mace</strong><span>Deep royal warmth in Mutton Dum stock</span></div>
+                            <span class="dh-spice-item__tag">Royal Stock</span>
+                        </li>
+                        <li class="dh-spice-item" data-rot="16" data-title="Blistered Fresh Curry Leaves" data-desc="Flash-fried to glass-crisp perfection and tossed hot over Chicken 65, Fish Fingers &amp; Prawn Fry.">
+                            <span class="dh-spice-item__n">06</span>
+                            <div><strong>Fresh Curry Leaves</strong><span>Glass-crisp finish over every dry starter</span></div>
+                            <span class="dh-spice-item__tag">Wok Toss</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: INTERACTIVE BUCKET BIRYANI CUSTOMIZER -->
+        <section class="dh-sec dh-sec--garnet" id="bucket-builder" aria-label="Customize your Bucket Biryani">
+            <div class="dh-wrap">
+                <div class="dh-sec__head">
+                    <h2>Build Your <em>Bucket Biryani</em> Feast</h2>
+                    <p>Configure your heat-sealed party bucket with your favourite Dum Biryani, crispy starter pairing, and spice profile — watch the weight &amp; price update live.</p>
+                </div>
+                <div class="dh-bucket-box">
+                    <div class="dh-bucket-stage">
+                        <img src="./assets/images/dish-bucket-biryani-cut.webp" alt="Customizable Grand Bucket Biryani" loading="lazy">
+                        <div class="dh-bucket-meta" aria-live="polite">3.2 kg · Chicken Dum · Classic Royal</div>
+                    </div>
+                    <div>
+                        <div class="dh-opt-group">
+                            <span class="dh-opt-label">1. Select Bucket Size</span>
+                            <div class="dh-opt-pills">
+                                <button class="dh-opt-pill" type="button" data-b-size="Mini Bucket (2–3)" data-weight="1.8 kg" data-usd="26" data-inr="749">Mini Bucket (2–3)</button>
+                                <button class="dh-opt-pill is-active" type="button" data-b-size="Family Bucket (4–5)" data-weight="3.2 kg" data-usd="44" data-inr="1299">Family Bucket (4–5)</button>
+                                <button class="dh-opt-pill" type="button" data-b-size="Party Bucket (7–8)" data-weight="5.5 kg" data-usd="74" data-inr="2199">Party Bucket (7–8)</button>
+                            </div>
+                        </div>
+                        <div class="dh-opt-group">
+                            <span class="dh-opt-label">2. Choose Dum Biryani Base</span>
+                            <div class="dh-opt-pills">
+                                <button class="dh-opt-pill is-active" type="button" data-b-protein="Chicken Dum" data-usd="0" data-inr="0">Chicken Dum</button>
+                                <button class="dh-opt-pill" type="button" data-b-protein="Mutton Dum" data-usd="9" data-inr="320">Mutton Dum</button>
+                                <button class="dh-opt-pill" type="button" data-b-protein="Prawn Biryani" data-usd="10" data-inr="350">Prawn Biryani</button>
+                                <button class="dh-opt-pill" type="button" data-b-protein="Fish Biryani" data-usd="8" data-inr="280">Fish Biryani</button>
+                            </div>
+                        </div>
+                        <div class="dh-opt-group">
+                            <span class="dh-opt-label">3. Pair with Crispy Starter</span>
+                            <div class="dh-opt-pills">
+                                <button class="dh-opt-pill is-active" type="button" data-b-starter="Chicken 65" data-usd="8" data-inr="220">Chicken 65</button>
+                                <button class="dh-opt-pill" type="button" data-b-starter="Chicken Lollypop Dry" data-usd="9" data-inr="249">Lollypop Dry</button>
+                                <button class="dh-opt-pill" type="button" data-b-starter="Drumstick Chicken" data-usd="9.5" data-inr="269">Drumstick</button>
+                                <button class="dh-opt-pill" type="button" data-b-starter="Prawn 65 Dry" data-usd="11" data-inr="320">Prawn 65 Dry</button>
+                                <button class="dh-opt-pill" type="button" data-b-starter="Fish Finger" data-usd="10" data-inr="289">Fish Finger</button>
+                                <button class="dh-opt-pill" type="button" data-b-starter="Crispy Prawn Fry" data-usd="11.5" data-inr="339">Crispy Prawn Fry</button>
+                            </div>
+                        </div>
+                        <div class="dh-opt-group">
+                            <span class="dh-opt-label">4. Spice &amp; Masala Level</span>
+                            <div class="dh-opt-pills">
+                                <button class="dh-opt-pill is-active" type="button" data-b-spice="Classic Royal">Classic Royal</button>
+                                <button class="dh-opt-pill" type="button" data-b-spice="Andhra Fire">Andhra Fire</button>
+                                <button class="dh-opt-pill" type="button" data-b-spice="Extra Double Masala">Double Masala</button>
+                            </div>
+                        </div>
+                        <div class="dh-bucket-foot">
+                            <div>
+                                <span style="display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dh-ink-2);">Live Bucket Total</span>
+                                <span class="dh-bucket-total">$52</span>
+                            </div>
+                            <button class="dh-btn dh-btn--gold" type="button" data-add-bucket data-cursor="Add">+ Add Custom Bucket to Bag</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7: LIVE CRISPY FRY VIDEO + ALL 13 SIGNATURE PRODUCTS MENU -->
+        <section class="dh-sec" id="full-menu" aria-label="Full 13-Product Menu">
+            <div class="dh-wrap">
+                <div class="dh-sec__head">
+                    <h2>All Thirteen <em>House Signatures</em></h2>
+                    <p>Every Biryani, Bucket, Crispy Chicken Starter, Coastal Seafood Fry, and Rich Masala — cooked fresh to order.</p>
+                </div>
+
+                <div class="dh-fry-banner">
+                    <div class="dh-fry-banner__media">
+                        <video autoplay muted loop playsinline preload="metadata" poster="./assets/images/crispy-fry-poster.webp" aria-label="Crispy Chicken 65, Chicken Lollypops and Prawn Fry sizzling in wok">
+						<source src="./assets/video/crispy-fry-sizzle-loop.mp4" type="video/mp4">
+					</video>
+                        <span class="dh-fry-banner__badge">Live Wok · 220&deg;C Flash Crisp</span>
+                    </div>
+                    <div class="dh-fry-banner__body">
+                        <h3>Crackling 65, Lollypops &amp; Golden Prawn Fry</h3>
+                        <p>Double-crisped to order and tossed hot with blistered curry leaves, slit green chillies, and crushed garlic — never soggy, always scorching hot beside your Biryani.</p>
+                        <button class="dh-btn dh-btn--gold" type="button" data-open-bag>Review Feast Bag</button>
+                    </div>
+                </div>
+
+                <div class="dh-filters" role="group" aria-label="Filter menu category">
+                    <button class="dh-filter-btn is-active" type="button" data-cat="all">All 13 Dishes</button>
+                    <button class="dh-filter-btn" type="button" data-cat="biryani">Dum Biryanis (6)</button>
+                    <button class="dh-filter-btn" type="button" data-cat="chicken">Crispy Chicken (3)</button>
+                    <button class="dh-filter-btn" type="button" data-cat="seafood">Seafood Fry (3)</button>
+                    <button class="dh-filter-btn" type="button" data-cat="curry">Masala Curry (1)</button>
+                </div>
+
+                <div class="dh-menu-grid">
+                    <!-- 1. Classic Biryani -->
+                    <article class="dh-card" data-cat="biryani">
+                        <div class="dh-card__media"><span class="dh-card__tag">House Classic</span><img src="./assets/images/dish-chicken-dum-cut.webp" alt="Signature Royal Biryani" loading="lazy"></div>
+                        <span class="dh-card__cat">Royal Dum Biryani</span>
+                        <h3>Signature Biryani</h3>
+                        <p>Fragrant saffron-and-ghee aged basmati slow-cooked with 11 toasted spices, crispy birista onions, mint &amp; mirchi salan.</p>
+                        <div class="dh-card__foot">
+                            <span class="dh-price dh-card__price" data-usd="12.5" data-inr="279">$12.50</span>
+                            <button class="dh-add-btn" type="button" data-name="Signature Biryani" data-usd="12.5" data-inr="279">+ Add</button>
+                        </div>
+                    </article>
+                    <!-- 2. Bucket Biryani -->
+                    <article class="dh-card" data-cat="biryani">
+                        <div class="dh-card__media"><span class="dh-card__tag">Serves 4–5</span><img src="./assets/images/dish-bucket-biryani-cut.webp" alt="Bucket Biryani" loading="lazy"></div>
+                        <span class="dh-card__cat">Family Feast</span>
+                        <h3>Bucket Biryani</h3>
+                        <p>Heat-locked party bucket brimming with layered saffron Dum Biryani, boiled eggs, roasted cashews, brinjal salan &amp; raita.</p>
+                        <div class="dh-card__foot">
+                            <span class="dh-price dh-card__price" data-usd="44" data-inr="1299">$44</span>
+                            <button class="dh-add-btn" type="button" data-name="Bucket Biryani" data-usd="44" data-inr="1299">+ Add</button>
+                        </div>
+                    </article>
+                    <!-- 3. Chicken Dum Biryani -->
+                    <article class="dh-card" data-cat="biryani">
+                        <div class="dh-card__media"><span class="dh-card__tag">Bestseller</span><img src="./assets/images/dish-chicken-dum-cut.webp" alt="Chicken Dum Biryani" loading="lazy"></div>
+                        <span class="dh-card__cat">Royal Dum Biryani</span>
+                        <h3>Chicken Dum Biryani</h3>
+                        <p>Overnight spiced bone-in chicken sealed under dough with fluffy Himalayan basmati, saffron milk &amp; caramelized shallots.</p>
+                        <div class="dh-card__foot">
+                            <span class="dh-price dh-card__price" data-usd="14.5" data-inr="349">$14.50</span>
+                            <button class="dh-add-btn" type="button" data-name="Chicken Dum Biryani" data-usd="14.5" data-inr="349">+ Add</button>
+                        </div>
+                    </article>
+                    <!-- 4. Mutton Dum Biryani -->
+                    <article class="dh-card" data-cat="biryani">
+                        <div class="dh-card__media"><span class="dh-card__tag">Chef Reserve</span><img src="./assets/images/dish-mutton-dum-cut.webp" alt="Mutton Dum Biryani" loading="lazy"></div>
+                        <span class="dh-card__cat">Royal Dum Biryani</span>
+                        <h3>Mutton Dum Biryani</h3>
+                        <p>Slow-braised tender bone-in mutton infused with star anise, shahi jeera, desi ghee &amp; double-layered saffron rice.</p>
+                        <div class="dh-card__foot">
+                            <span class="dh-price dh-card__price" data-usd="17.5" data-inr="449">$17.50</span>
+                            <button class="dh-add-btn" type="button" data-name="Mutton Dum Biryani" data-usd="17.5" data-inr="449">+ Add</button>
+                        </div>
+                    </article>
+                    <!-- 5. Prawn Biryani -->
+                    <article class="dh-card" data-cat="biryani">
+                        <div class="dh-card__media"><span class="dh-card__tag">Coastal Dum</span><img src="./assets/images/dish-prawn-fish-cut.webp" alt="Prawn Biryani" loading="lazy"></div>
+                        <span class="dh-card__cat">Seafood Biryani</span>
+                        <h3>Prawn Biryani</h3>
+                        <p>Plump tiger prawns seared in Tellicherry pepper and tempered curry leaves, gently steamed into golden saffron basmati.</p>
+                        <div class="dh-card__foot">
+                            <span class="dh-price dh-card__price" data-usd="18" data-inr="469">$18</span>
+                            <button class="dh-add-btn" type="button" data-name="Prawn Biryani" data-usd="18" data-inr="469">+ Add</button>
+                        </div>
+                    </article>
+                    <!-- 6. Fish Biryani -->
+                    <article class="dh-card" data-cat="biryani">
+                        <div class="dh-card__media"><span class="dh-card__tag">Boneless Seer</span><img src="./assets/images/dish-prawn-fish-cut.webp" alt="Fish Biryani" loading="lazy"></div>
+                        <span class="dh-card__cat">Seafood Biryani</span>
+                        <h3>Fish Biryani</h3>
+                        <p>Pan-seared coastal seer fish medallions layered delicately with turmeric-herb masala, mint, fried onions &amp; aromatic basmati.</p>
+                        <div class="dh-card__foot">
+                            <span class="dh-price dh-card__price" data-usd="16.5" data-inr="429">$16.50</span>
+                            <button class="dh-add-btn" type="button" data-name="Fish Biryani" data-usd="16.5" data-inr="429">+ Add</button>
+                        </div>
+                    </article>
+                    <!-- 7. Chicken 65 -->
+                    <article class="dh-card" data-cat="chicken">
+                        <div class="dh-card__media"><span class="dh-card__tag">Fiery Classic</span><img src="./assets/images/dish-chicken65-cut.webp" alt="Chicken 65" loading="lazy"></div>
+                        <span class="dh-card__cat">Crispy Chicken Starter</span>
+                        <h3>Chicken 65</h3>
+                        <p>South-India's iconic ruby-red crispy boneless chicken tossed hot with blistered curry leaves, green chillies &amp; garlic.</p>
+                        <div class="dh-card__foot">
+                            <span class="dh-price dh-card__price" data-usd="11" data-inr="269">$11</span>
+                            <button class="dh-add-btn" type="button" data-name="Chicken 65" data-usd="11" data-inr="269">+ Add</button>
+                        </div>
+                    </article>
+                    <!-- 8. Chicken Lollypop Dry -->
+                    <article class="dh-card" data-cat="chicken">
+                        <div class="dh-card__media"><span class="dh-card__tag">Wok Crisp</span><img src="./assets/images/dish-chicken65-cut.webp" alt="Chicken Lollypop Dry" loading="lazy"></div>
+                        <span class="dh-card__cat">Crispy Chicken Starter</span>
+                        <h3>Chicken Lollypop Dry</h3>
+                        <p>Six frenched crispy chicken wings glazed in smoky crushed chilli, roasted garlic, cracked pepper &amp; tangy lime zest.</p>
+                        <div class="dh-card__foot">
+                            <span class="dh-price dh-card__price" data-usd="12" data-inr="289">$12</span>
+                            <button class="dh-add-btn" type="button" data-name="Chicken Lollypop Dry" data-usd="12" data-inr="289">+ Add</button>
+                        </div>
+                    </article>
+                    <!-- 9. Drumstick Chicken -->
+                    <article class="dh-card" data-cat="chicken">
+                        <div class="dh-card__media"><span class="dh-card__tag">Juicy Bone-In</span><img src="./assets/images/dish-chicken65-cut.webp" alt="Drumstick Chicken" loading="lazy"></div>
+                        <span class="dh-card__cat">Crispy Chicken Starter</span>
+                        <h3>Drumstick Chicken</h3>
+                        <p>Plump spiced chicken drumsticks marinated in yoghurt, Kashmiri chilli &amp; crushed coriander, fried to a golden crackling skin.</p>
+                        <div class="dh-card__foot">
+                            <span class="dh-price dh-card__price" data-usd="12.5" data-inr="309">$12.50</span>
+                            <button class="dh-add-btn" type="button" data-name="Drumstick Chicken" data-usd="12.5" data-inr="309">+ Add</button>
+                        </div>
+                    </article>
+                    <!-- 10. Prawn 65 Dry -->
+                    <article class="dh-card" data-cat="seafood">
+                        <div class="dh-card__media"><span class="dh-card__tag">Crispy Spicy</span><img src="./assets/images/dish-masala-fry-cut.webp" alt="Prawn 65 Dry" loading="lazy"></div>
+                        <span class="dh-card__cat">Seafood Fry</span>
+                        <h3>Prawn 65 Dry</h3>
+                        <p>Flash-crisped jumbo prawns coated in fiery Guntur chilli, ginger-garlic &amp; glass-crisp curry leaves with fresh lime wedges.</p>
+                        <div class="dh-card__foot">
+                            <span class="dh-price dh-card__price" data-usd="14.5" data-inr="369">$14.50</span>
+                            <button class="dh-add-btn" type="button" data-name="Prawn 65 Dry" data-usd="14.5" data-inr="369">+ Add</button>
+                        </div>
+                    </article>
+                    <!-- 11. Fish Finger -->
+                    <article class="dh-card" data-cat="seafood">
+                        <div class="dh-card__media"><span class="dh-card__tag">Golden Crunch</span><img src="./assets/images/dish-masala-fry-cut.webp" alt="Fish Finger" loading="lazy"></div>
+                        <span class="dh-card__cat">Seafood Fry</span>
+                        <h3>Fish Finger</h3>
+                        <p>Tender boneless coastal white fish strips in spiced panko-herb crust, fried golden and served with house mint-tartar dip.</p>
+                        <div class="dh-card__foot">
+                            <span class="dh-price dh-card__price" data-usd="13" data-inr="319">$13</span>
+                            <button class="dh-add-btn" type="button" data-name="Fish Finger" data-usd="13" data-inr="319">+ Add</button>
+                        </div>
+                    </article>
+                    <!-- 12. Crispy Prawn Fry -->
+                    <article class="dh-card" data-cat="seafood">
+                        <div class="dh-card__media"><span class="dh-card__tag">Coastal Roast</span><img src="./assets/images/dish-masala-fry-cut.webp" alt="Crispy Prawn Fry" loading="lazy"></div>
+                        <span class="dh-card__cat">Seafood Fry</span>
+                        <h3>Crispy Prawn Fry</h3>
+                        <p>Tawa-crisped tiger prawns crusted in roasted fennel, Tellicherry black pepper, shallots &amp; aromatic curry-leaf oil.</p>
+                        <div class="dh-card__foot">
+                            <span class="dh-price dh-card__price" data-usd="15" data-inr="389">$15</span>
+                            <button class="dh-add-btn" type="button" data-name="Crispy Prawn Fry" data-usd="15" data-inr="389">+ Add</button>
+                        </div>
+                    </article>
+                    <!-- 13. Chicken Masala -->
+                    <article class="dh-card" data-cat="curry">
+                        <div class="dh-card__media"><span class="dh-card__tag">Rich Gravy</span><img src="./assets/images/dish-masala-fry-cut.webp" alt="Chicken Masala" loading="lazy"></div>
+                        <span class="dh-card__cat">Signature Curry</span>
+                        <h3>Chicken Masala</h3>
+                        <p>Succulent chicken slow-simmered in deeply caramelized onion-tomato masala, roasted cashew cream &amp; stone-ground garam masala.</p>
+                        <div class="dh-card__foot">
+                            <span class="dh-price dh-card__price" data-usd="13.5" data-inr="329">$13.50</span>
+                            <button class="dh-add-btn" type="button" data-name="Chicken Masala" data-usd="13.5" data-inr="329">+ Add</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 8: PINNED HORIZONTAL CULINARY PROCESS REEL -->
+        <section class="dh-journey" id="dum-journey" aria-label="How every handi is crafted">
+            <div class="dh-wrap">
+                <div class="dh-journey__head">
+                    <div>
+                        <span class="dh-eyebrow" style="margin-bottom:10px;">Four Stages of Craft</span>
+                        <h2>From Dawn Spice Toast to Sealed Handi</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="dh-journey__viewport">
+                <div class="dh-journey__track">
+                    <article class="dh-jcard" data-cursor="Craft">
+                        <div class="dh-jcard__media">
+                            <video autoplay muted loop playsinline preload="metadata" poster="./assets/images/ghee-pour-poster.webp" aria-hidden="true">
+							<source src="./assets/video/spice-ghee-pour-scrub.mp4" type="video/mp4">
+						</video>
+                            <span class="dh-jcard__num" aria-hidden="true">01</span>
+                        </div>
+                        <div class="dh-jcard__body">
+                            <h3>Overnight Marinade</h3>
+                            <p>Fresh chicken, mutton, prawns &amp; fish rest in thick hung curd, crushed ginger-garlic, and 11 morning-toasted spices.</p>
+                        </div>
+                    </article>
+                    <article class="dh-jcard" data-cursor="Craft">
+                        <div class="dh-jcard__media">
+                            <img src="./assets/images/dish-chicken-dum-cut.webp" style="object-fit:contain;padding:18px;background:#0e0806;" alt="Layered basmati rice and saffron" loading="lazy">
+                            <span class="dh-jcard__num" aria-hidden="true">02</span>
+                        </div>
+                        <div class="dh-jcard__body">
+                            <h3>Aged Basmati Layering</h3>
+                            <p>Two-year aged extra-long basmati is par-boiled with whole bay leaf, shahi jeera &amp; cardamom, then layered over spiced meat.</p>
+                        </div>
+                    </article>
+                    <article class="dh-jcard" data-cursor="Craft">
+                        <div class="dh-jcard__media">
+                            <video autoplay muted loop playsinline preload="metadata" poster="./assets/images/hero-dum-poster.webp" aria-hidden="true">
+							<source src="./assets/video/hero-dum-handi-scrub.mp4" type="video/mp4">
+						</video>
+                            <span class="dh-jcard__num" aria-hidden="true">03</span>
+                        </div>
+                        <div class="dh-jcard__body">
+                            <h3>90-Minute Coal Dum Seal</h3>
+                            <p>Heavy copper handis are sealed tight with wheat dough and resting embers on top &amp; bottom so steam locks in every aroma.</p>
+                        </div>
+                    </article>
+                    <article class="dh-jcard" data-cursor="Craft">
+                        <div class="dh-jcard__media">
+                            <video autoplay muted loop playsinline preload="metadata" poster="./assets/images/crispy-fry-poster.webp" aria-hidden="true">
+							<source src="./assets/video/crispy-fry-sizzle-loop.mp4" type="video/mp4">
+						</video>
+                            <span class="dh-jcard__num" aria-hidden="true">04</span>
+                        </div>
+                        <div class="dh-jcard__body">
+                            <h3>220&deg;C Crispy Wok Toss</h3>
+                            <p>Chicken 65, Lollypops, Drumsticks, Fish Fingers &amp; Crispy Prawns are flash-fried and tossed with crackling curry leaves to order.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 9: INTERACTIVE FAQ ACCORDION -->
+        <section class="dh-sec dh-sec--surface" aria-label="Frequently Asked Questions">
+            <div class="dh-wrap">
+                <div class="dh-sec__head">
+                    <h2>Good to <em>Know</em></h2>
+                    <p>Quick answers about our Bucket Biryanis, spice levels, delivery packaging, and bulk party orders.</p>
+                </div>
+                <div class="dh-faq">
+                    <div class="dh-faq__item">
+                        <button class="dh-faq__q" type="button"><span>How many people does a Bucket Biryani serve?</span><span class="dh-faq__plus">+</span></button>
+                        <div class="dh-faq__a">
+                            <p>Mini Buckets (1.8 kg) serve 2–3, Family Buckets (3.2 kg) serve 4–5 generously, and Party Buckets (5.5 kg) serve 7–8 with eggs, salan, and raita included.</p>
+                        </div>
+                    </div>
+                    <div class="dh-faq__item">
+                        <button class="dh-faq__q" type="button"><span>Are Prawn 65 Dry, Fish Fingers &amp; Chicken 65 delivered crispy?</span><span class="dh-faq__plus">+</span></button>
+                        <div class="dh-faq__a">
+                            <p>Yes — every dry starter is packed in vented kraft-foil crisp boxes lined with fresh banana leaf so steam escapes and the crust stays crackling hot.</p>
+                        </div>
+                    </div>
+                    <div class="dh-faq__item">
+                        <button class="dh-faq__q" type="button"><span>Can we customize the spice level for kids or spice lovers?</span><span class="dh-faq__plus">+</span></button>
+                        <div class="dh-faq__a">
+                            <p>Choose Classic Royal (aromatic medium), Andhra Fire (extra Guntur chilli), or Extra Double Masala right inside our Bucket Builder or Order Bag.</p>
+                        </div>
+                    </div>
+                    <div class="dh-faq__item">
+                        <button class="dh-faq__q" type="button"><span>How long does Dum Biryani stay hot in the bucket?</span><span class="dh-faq__plus">+</span></button>
+                        <div class="dh-faq__a">
+                            <p>Our insulated food-grade buckets lock steam and aroma for up to 90 minutes, arriving at table temperature ready to serve straight out of the pot.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CLOSING VIDEO CTA BAND -->
+        <section class="dh-cta-band" aria-label="Order Royal Dum Biryani">
+            <video autoplay muted loop playsinline preload="metadata" poster="./assets/images/hero-dum-poster.webp" aria-hidden="true">
+			<source src="./assets/video/hero-dum-handi-scrub.mp4" type="video/mp4">
+		</video>
+            <div class="dh-cta-band__card">
+                <span class="dh-eyebrow" style="margin-bottom:16px;"><i aria-hidden="true"></i>Fresh Batch Opens Every Hour</span>
+                <h2>Crack Open a Steaming Handi Tonight.</h2>
+                <p>Order single handis, Family Bucket Biryanis, or a complete Chicken 65 &amp; Crispy Seafood platter delivered piping hot.</p>
+                <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+                    <a class="dh-btn dh-btn--gold" href="#bucket-builder">Build a Bucket Feast</a>
+                    <button class="dh-btn dh-btn--ghost" type="button" data-open-bag>Open Feast Bag</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="dh-ftr">
+        <div class="dh-wrap dh-ftr__in">
+            <div><strong>ZAIKA DECCAN</strong> · Slow-Cooked Dum &amp; Crispy Delights</div>
+            <div>Open Daily · 11:30 AM – 11:30 PM · Prices auto-match your region (&#8377; INR / $ USD)</div>
+            <div>&copy; 2026 Zaika Deccan Kitchen</div>
+        </div>
+    </footer>
+
+    <!-- Slide-Out Order Bag Drawer -->
+    <div class="dh-drawer-bg" id="dh-bag-drawer" hidden role="dialog" aria-modal="true" aria-label="Feast Order Bag">
+        <div class="dh-drawer">
+            <div class="dh-drawer__head">
+                <h3>Your Feast Bag</h3>
+                <button class="dh-drawer__close" type="button" data-close-bag aria-label="Close">&times;</button>
+            </div>
+            <ul class="dh-drawer__items"></ul>
+            <div class="dh-drawer__foot">
+                <div class="dh-drawer__sum"><span>Total</span><span data-bag-total>$0</span></div>
+                <button class="dh-btn dh-btn--gold" type="button" data-checkout-demo style="width:100%;">Confirm Feast Order &rarr;</button>
+            </div>
+        </div>
+    </div>
+    <div class="dh-toast" id="dh-toast" role="status" aria-live="polite"></div>
+
+    <script defer src="./assets/js/vendor/gsap.min.js"></script>
+    <script defer src="./assets/js/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="./assets/js/vendor/lenis.min.js"></script>
+    <script defer src="./assets/js/main.js"></script>
+</body>
+
+</html>

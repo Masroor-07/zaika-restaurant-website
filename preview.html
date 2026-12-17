@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview — Zaika Deccan — Slow-Cooked Dum &amp; Crispy Delights</title>
+<link rel="stylesheet" href="./assets/css/fonts.css">
+<link rel="stylesheet" href="./assets/css/preview.css">
+</head>
+<body class="ch-pv notranslate">
+<header class="ch-pv__bar" id="top">
+	<a class="ch-pv__brand" href="#top" title="Zaika Deccan — Slow-Cooked Dum &amp; Crispy Delights">
+		<span class="ch-pv__brand-title">Zaika Deccan</span><span class="ch-pv__brand-sub"> — Slow-Cooked Dum &amp; Crispy Delights</span>
+	</a>
+	<nav class="ch-pv__nav" aria-label="Primary navigation">
+		<a href="#menu" data-modal="menu">Menu</a>
+		<a href="#specials" data-modal="specials">Specials</a>
+		<a href="#about" data-modal="about">About</a>
+		<a href="#contact" data-modal="contact">Contact</a>
+	</nav>
+	<div class="ch-pv__right">
+		<div class="ch-pv__devices" role="group" aria-label="Screen size">
+			<button type="button" data-w="" aria-pressed="true">Desktop</button>
+			<button type="button" data-w="820" aria-pressed="false">Tablet</button>
+			<button type="button" data-w="390" aria-pressed="false">Phone</button>
+		</div>
+		<a class="ch-pv__cta" href="#reserve" data-modal="reserve">Reserve / Order</a>
+	</div>
+</header>
+<main class="ch-pv__stage">
+	<iframe class="ch-pv__frame" src="./index.html" title="Zaika Deccan — Slow-Cooked Dum &amp; Crispy Delights, live preview"></iframe>
+</main>
+<div class="ch-pv__modal" id="ch-pv-modal" role="dialog" aria-modal="true" aria-labelledby="ch-pv-modal-title" hidden>
+	<div class="ch-pv__modal-card">
+		<div class="ch-pv__modal-head">
+			<h2 id="ch-pv-modal-title"></h2>
+			<button type="button" class="ch-pv__modal-close" aria-label="Close">&times;</button>
+		</div>
+		<div class="ch-pv__modal-body" id="ch-pv-modal-body"></div>
+	</div>
+</div>
+<script>
+(function () {
+	var frame = document.querySelector('.ch-pv__frame');
+	var btns = document.querySelectorAll('.ch-pv__devices button');
+	Array.prototype.forEach.call(btns, function (b) {
+		b.addEventListener('click', function () {
+			Array.prototype.forEach.call(btns, function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+			var w = b.getAttribute('data-w');
+			frame.style.width = w ? w + 'px' : '';
+			frame.classList.toggle('is-device', !!w);
+		});
+	});
+
+	var modal = document.getElementById('ch-pv-modal');
+	var modalTitle = document.getElementById('ch-pv-modal-title');
+	var modalBody = document.getElementById('ch-pv-modal-body');
+	var closeBtn = modal.querySelector('.ch-pv__modal-close');
+	var modalTriggers = document.querySelectorAll('[data-modal]');
+	var sections = {
+		menu: {
+			title: 'Zaika Deccan Menu',
+			html: '<p>Explore our signature clay-pot dum biryanis and golden crispy fries crafted fresh to order.</p><ul><li><strong>Hyderabadi Dum Biryani</strong> — Saffron-infused basmati &amp; slow-braised spices</li><li><strong>Crispy Chicken 65 &amp; Fry</strong> — Double-crisp Deccan spice glaze</li><li><strong>Zaika Handi Combos</strong> — Family handi pots with mirchi ka salan &amp; raita</li></ul>'
+		},
+		specials: {
+			title: "Chef's Specials",
+			html: '<p>Limited-batch dishes prepared daily with house-ground Deccan masalas.</p><ul><li><strong>Nizami Zafrani Handi</strong> — Slow-sealed charcoal dum</li><li><strong>Pepper Garlic Crispy Fry</strong> — Crunchy, smoky &amp; aromatic</li><li><strong>Double Ka Meetha</strong> — Warm saffron-cardamom bread pudding</li></ul>'
+		},
+		about: {
+			title: 'About Zaika Deccan',
+			html: '<p><strong>Zaika Deccan — Slow-Cooked Dum &amp; Crispy Delights</strong> brings traditional Deccan handi cooking together with crisp, bold street-style fries in a modern dining experience.</p>'
+		},
+		contact: {
+			title: 'Contact Us',
+			html: '<p>Questions about dining, catering, or bulk handi orders?</p><ul><li><strong>Hours:</strong> Daily, 12:00 PM – 11:30 PM</li><li><strong>Email:</strong> hello@zaikadeccan.com</li><li><strong>Catering &amp; Events:</strong> Available for private gatherings</li></ul>'
+		},
+		reserve: {
+			title: 'Reserve a Table or Order Online',
+			html: '<p>Choose how you would like to enjoy Zaika Deccan today:</p><ul><li><strong>Dine-In Reservation:</strong> Book your table for lunch or dinner</li><li><strong>Handi Takeaway &amp; Delivery:</strong> Sealed clay-pot freshness delivered hot</li></ul>'
+		}
+	};
+
+	function closeModal() {
+		modal.hidden = true;
+		Array.prototype.forEach.call(modalTriggers, function (t) { t.removeAttribute('aria-current'); });
+	}
+
+	Array.prototype.forEach.call(modalTriggers, function (trigger) {
+		trigger.addEventListener('click', function (e) {
+			var key = trigger.getAttribute('data-modal');
+			var data = sections[key];
+			if (!data) { return; }
+			e.preventDefault();
+			Array.prototype.forEach.call(modalTriggers, function (t) { t.removeAttribute('aria-current'); });
+			trigger.setAttribute('aria-current', 'true');
+			modalTitle.textContent = data.title;
+			modalBody.innerHTML = data.html;
+			modal.hidden = false;
+			closeBtn.focus();
+		});
+	});
+
+	closeBtn.addEventListener('click', closeModal);
+	modal.addEventListener('click', function (e) {
+		if (e.target === modal) { closeModal(); }
+	});
+	document.addEventListener('keydown', function (e) {
+		if (e.key === 'Escape' && !modal.hidden) { closeModal(); }
+	});
+}());
+</script>
+</body>
+</html>
